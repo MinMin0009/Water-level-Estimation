@@ -1,0 +1,14 @@
+# Place your training images here
+# 
+# 🖼️ SUPPORTED FORMATS:
+# - Common: .jpg, .jpeg, .png, .bmp
+# - Advanced: .tiff, .tif, .webp, .jfif  
+# - Scientific: .ppm, .pgm
+# - Case insensitive (JPG, PNG, etc.)
+# 
+# Example structure:
+# dataset_root/images/
+# ├── image_001.jpg
+# ├── image_002.png
+# ├── image_003.tiff
+# └── ...

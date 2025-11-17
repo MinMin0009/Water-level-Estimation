@@ -1,0 +1,61 @@
+# Water Level Estimation Configuration - YOLO Format
+dataset:
+  images_dir: "F:/Yolov9Seg/water-level-estimation/dataset_root/images"
+  annotations_dir: "F:/Yolov9Seg/water-level-estimation/dataset_root/annotations"  # COCO JSON files
+  labels_dir: "F:/Yolov9Seg/water-level-estimation/dataset_root/labels"            # YOLO TXT files (generated)
+  train_split: 0.8
+  val_split: 0.2
+
+model:
+  input_size: 512
+  num_classes: 2  # glass, water
+  model_name: "yolov8n-seg.pt"  # Using YOLOv8 as YOLOv9e base
+  
+training:
+  epochs: 200
+  batch_size: 32
+  learning_rate: 0.00001
+  weight_decay: 0.000001
+  patience: 200
+  num_workers: 4
+  device: "auto"  # auto, cuda, cpu
+  mixed_precision: true
+  
+augmentation:
+  use_augmentation: true
+  horizontal_flip: 0.5
+  brightness: 0.2
+  contrast: 0.2
+  rotation: 10
+  
+inference:
+  confidence_threshold: 0.5
+  iou_threshold: 0.7
+  visualization_alpha: 0.6
+
+paths:
+  weights_dir: "F:/Yolov9Seg/water-level-estimation/weights"
+  outputs_dir: "F:/Yolov9Seg/water-level-estimation/outputs"
+  logs_dir: "F:/Yolov9Seg/water-level-estimation/logs"
+
+# Supported image formats
+supported_image_formats:
+  - ".jpg"
+  - ".jpeg" 
+  - ".png"
+  - ".bmp"
+  - ".tiff"
+  - ".tif"
+  - ".webp"
+  - ".jfif"
+  - ".ppm"
+  - ".pgm"
+
+classes:
+  0: "glass"   # glass container
+  1: "water"   # water inside container
+
+# YOLO data structure
+yolo:
+  data_yaml: "F:/Yolov9Seg/water-level-estimation/config.yaml"
+  names: ["glass", "water"]

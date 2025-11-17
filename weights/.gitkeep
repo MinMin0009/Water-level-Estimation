@@ -1,0 +1,17 @@
+# Model weights will be saved here
+# 
+# 💾 TRAINING OUTPUTS:
+# ├── best.pt              # Best model weights
+# ├── last.pt              # Latest checkpoint
+# └── water_level_model/   # YOLO training folder
+#     ├── weights/
+#     │   ├── best.pt
+#     │   └── last.pt
+#     ├── train_results.png
+#     ├── val_results.png
+#     └── confusion_matrix.png
+#
+# 📦 EXPORT FORMATS:
+# ├── best.onnx           # ONNX format
+# ├── best.torchscript    # TorchScript
+# └── best.tflite         # TensorFlow Lite

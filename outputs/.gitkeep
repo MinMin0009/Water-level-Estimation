@@ -1,0 +1,12 @@
+# Inference results will be saved here
+# 
+# 📊 INFERENCE OUTPUTS:
+# ├── image_001_result.jpg    # Visualized results
+# ├── image_002_result.jpg
+# ├── video_001_result.mp4    # Processed videos
+# └── webcam_capture_*.jpg    # Webcam captures
+#
+# 📈 RESULT FORMATS:
+# - Images: Original with overlays and water level %
+# - Videos: Frame-by-frame processing with annotations
+# - Real-time: Live visualization with FPS counter

@@ -1,0 +1,15 @@
+# Training logs and monitoring data will be saved here
+# 
+# 📋 LOG FILES:
+# ├── training.log           # Detailed training logs
+# ├── water_level.log        # General application logs
+# ├── training_history.png   # Training curves (if using custom trainer)
+# └── performance_stats.json # Inference performance data
+#
+# 📊 YOLO TRAINING LOGS:
+# └── water_level_model/     # YOLO training outputs
+#     ├── args.yaml          # Training arguments
+#     ├── events.out.tfevents # TensorBoard events
+#     ├── train_results.png  # Training results visualization
+#     ├── val_results.png    # Validation results
+#     └── confusion_matrix.png

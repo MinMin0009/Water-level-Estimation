@@ -1,0 +1,134 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyTorch
+*.pth
+*.pt
+runs/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dataset files (large files)
+dataset_root/images/*.jpg
+dataset_root/images/*.jpeg
+dataset_root/images/*.png
+dataset_root/images/*.bmp
+dataset_root/images/*.tiff
+dataset_root/images/*.tif
+dataset_root/images/*.webp
+dataset_root/images/*.jfif
+dataset_root/images/*.ppm
+dataset_root/images/*.pgm
+
+# COCO annotation files
+dataset_root/annotations/*.json
+
+# YOLO label files (generated)
+dataset_root/labels/*.txt
+dataset_root/labels/*.yaml
+dataset_root/labels/*.csv
+dataset_root/labels/*.xlsx
+dataset_root/labels/*.json
+
+# Model weights (large)
+weights/*.pt
+weights/*.pth
+weights/*.onnx
+weights/*.engine
+weights/*.torchscript
+weights/*.tflite
+weights/*.coreml
+
+# YOLO training outputs
+weights/water_level_model/
+runs/
+
+# Inference outputs
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.png
+outputs/*.mp4
+outputs/*.avi
+outputs/webcam_capture_*
+
+# Logs
+logs/*.log
+logs/*.txt
+logs/*.png
+logs/*.json
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# YOLO specific
+data.yaml
+test_data.yaml
+*.cache
+
+# Wandb
+wandb/
+
+# MLflow
+mlruns/
+
+# Tensorboard
+runs/
+*.tfevents*
+
+# Performance monitoring
+performance_stats.json

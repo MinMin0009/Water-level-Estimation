@@ -1,0 +1,19 @@
+# Place your COCO JSON annotation files here
+# Each image should have a corresponding .json annotation file
+#
+# 📝 ANNOTATION FORMAT: COCO JSON
+# 
+# Required classes in annotations:
+# 🥛 GLASS CONTAINER (→ Class 0):
+#    - "glass", "cup", "bottle", "container"
+# 💧 WATER CONTENT (→ Class 1):  
+#    - "water", "liquid", "fluid"
+#
+# Example structure:
+# dataset_root/annotations/
+# ├── image_001.json
+# ├── image_002.json
+# └── ...
+#
+# Use any labeling tool that exports COCO format:
+# - CVAT, LabelMe, Roboflow, etc.
